@@ -580,7 +580,6 @@ namespace seal
         size_t coeff_modulus_size = parms.coeff_modulus().size();
         size_t encrypted1_size = encrypted1.size();
         size_t encrypted2_size = encrypted2.size();
-        uint64_t f = 9;
 
         // Determine destination.size()
         // Default is 3 (c_0, c_1, c_2)
